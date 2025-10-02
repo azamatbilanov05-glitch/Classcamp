@@ -1,0 +1,579 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121118;
+    font-family: Roboto;
+
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+/* heder */
+header {
+    background-color: #FFFFFF;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+
+}
+
+.head1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    img {
+        padding-right: 50px;
+    }
+
+    a {
+        font-weight: 400;
+        font-size: 16px;
+        text-decoration: none;
+        color: #000000;
+
+
+    }
+}
+
+.head2 {
+
+    button {
+        font-weight: 400;
+        font-size: 16px;
+        letter-spacing: 0.42px;
+        color: #000000;
+        border: none;
+        background-color: #FFFFFF;
+        padding-left: 15px;
+
+
+
+    }
+}
+
+/* heder */
+
+/* hero */
+.hero {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h1 {
+        font-weight: 400;
+        font-size: 63px;
+        letter-spacing: 2.88px;
+        color: #FFFFFF;
+        padding-top: 70px;
+
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 36px;
+        color: #FFFFFF;
+        padding: 40px 0;
+    }
+
+    button {
+
+        font-weight: 400;
+        font-size: 23px;
+        line-height: 26.4px;
+        color: #FFFFFF;
+        background-color: #FF4343;
+        border-radius: 8px;
+        border: none;
+        padding: 15px 20px;
+        margin: 15px 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+    }
+
+    h5 {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        color: #FFFFFF;
+        padding-bottom: 60px;
+
+    }
+}
+
+.hero-imeg {
+    position: relative;
+}
+
+.phon {
+    position: absolute;
+    right: 0;
+}
+
+
+/* hero */
+
+/* hero2 */
+
+.hero2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 160px 0;
+}
+
+.h2-tex {
+    padding-bottom: 150px;
+
+    h2 {
+        font-weight: 400;
+        font-size: 58px;
+        line-height: 70.4px;
+        letter-spacing: 1.92px;
+        color: #FFFFFF;
+        padding-bottom: 30px;
+
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 26px;
+        line-height: 37.8px;
+        letter-spacing: 1.08px;
+        color: #FFFFFF80;
+        padding-top: 30px;
+
+    }
+}
+
+.h2-img {
+    display: flex;
+    position: relative;
+
+
+}
+
+.h2-phon {
+    position: absolute;
+    right: 0;
+    bottom: 70px;
+}
+
+
+
+/* hero2 */
+
+/* enrich */
+.enrich {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 70px;
+}
+
+.enrich-block {
+    width: 560px;
+    height: 360px;
+    background-color: #1f1f20;
+    position: relative;
+    border-radius: 50px;
+
+
+}
+
+.lime-blue {
+    position: relative;
+    right: 0;
+    bottom: 0;
+}
+
+
+.lemon-lime {
+    width: 250px;
+    position: absolute;
+    right: 40px;
+    top: 190px;
+
+
+}
+
+.tex-red {
+    width: 280px;
+    height: 360px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom, #f39c12, #e74c3c);
+    position: absolute;
+    top: -40px;
+    left: 40px;
+
+    h3 {
+        color: #FFFFFF;
+        text-align: center;
+        padding-top: 100px;
+        line-height: 30px;
+    }
+}
+
+.icon-enr {
+    width: 50px;
+    height: 50px;
+    background-color: #1c1b1e;
+    border-radius: 50%;
+    border: 5px solid #343434;
+    position: absolute;
+    left: 280px;
+    top: -55px;
+
+
+
+    ion-icon {
+        width: 25px;
+        height: 25px;
+        color: #FFFFFF;
+        padding: 8px;
+
+    }
+}
+
+.icon-enr2 {
+    width: 50px;
+    height: 50px;
+    background-color: #1c1b1e;
+    border-radius: 50%;
+    border: 5px solid #343434;
+    position: absolute;
+    left: 490px;
+    bottom: 140px;
+
+
+    ion-icon {
+        width: 25px;
+        height: 25px;
+        color: #FFFFFF;
+        padding: 8px;
+
+    }
+}
+
+.text-block {
+
+
+    h2 {
+        font-weight: 400;
+        font-size: 58px;
+        line-height: 70.4px;
+        letter-spacing: 1.92px;
+        color: #FFFFFF;
+        padding-bottom: 20px;
+
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 37.8px;
+        letter-spacing: 1.08px;
+        color: #FFFFFF80;
+        padding-top: 10px;
+
+        span {
+            font-weight: 700;
+            color: #FFFFFF;
+
+        }
+
+    }
+}
+
+
+/* enrich */
+
+/* hero3 */
+.hero3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 140px 0;
+}
+
+.h3-tex {
+
+
+    h2 {
+        font-weight: 400;
+        font-size: 54px;
+        line-height: 70.4px;
+        letter-spacing: 3.2px;
+        color: #FFFFFF;
+        padding-bottom: 10px;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 37.8px;
+        letter-spacing: 1.08px;
+        color: #FFFFFF80;
+        padding-top: 10px;
+
+        span {
+            font-weight: 700;
+            color: #FFFFFF;
+
+        }
+
+    }
+
+}
+
+.h3-block {
+    width: 500px;
+    height: 300px;
+    background-color: #1d1924;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+
+
+}
+
+.h3-block1 {
+    display: flex;
+    justify-content: space-around;
+    width: 350px;
+    height: 70px;
+    background-color: #0f0f0f;
+    padding: 10px 5px;
+    border-radius: 8px;
+
+
+    ion-icon {
+        width: 35px;
+        height: 35px;
+        color: #FFFFFF;
+
+    }
+
+    div {
+
+        h4 {
+            font-weight: 400;
+            font-size: 16px;
+            letter-spacing: 1.08px;
+            color: #FFFFFF;
+            padding-bottom: 10px;
+
+        }
+
+        p {
+            font-weight: 300;
+            font-size: 10px;
+            letter-spacing: 1.08px;
+            color: #FFFFFF80;
+
+
+        }
+    }
+
+    .red {
+        width: 50px;
+        height: 30px;
+        background-color: red;
+        border-radius: 40px;
+        border: none;
+    }
+}
+
+
+.h3-block2 {
+    display: flex;
+    justify-content: space-around;
+    width: 350px;
+    height: 70px;
+    background-color: #0f0f0f;
+    padding: 10px 5px;
+    border-radius: 8px;
+    margin-top: 15px;
+
+
+    ion-icon {
+        width: 35px;
+        height: 35px;
+        color: #FFFFFF;
+
+    }
+
+    div {
+        padding-right: 33px;
+
+        h4 {
+            font-weight: 400;
+            font-size: 16px;
+            letter-spacing: 1.08px;
+            color: #FFFFFF;
+            padding-bottom: 10px;
+
+        }
+
+        p {
+            font-weight: 300;
+            font-size: 10px;
+            letter-spacing: 1.08px;
+            color: #FFFFFF80;
+
+
+        }
+    }
+
+    .red {
+        width: 50px;
+        height: 30px;
+        background-color: red;
+        border-radius: 40px;
+        border: none;
+    }
+}
+
+/* hero3 */
+
+/* link */
+.link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+
+}
+
+.link-block {
+    width: 500px;
+    height: 330px;
+    background-color: #2b2929;
+    position: relative;
+    border-radius: 25px;
+}
+
+.link-apps {
+    display: flex;
+    color: white;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.link-item {
+    width: 70px;
+    height: 280px;
+    font-size: 28px;
+    padding: 15px 0 0 15px;
+    margin-left: -15px;
+    border-top-left-radius: 25px;
+
+}
+
+.youtube {
+    background-color: red;
+    width: 70px;
+    height: 280px;
+    font-size: 36px;
+    padding: 15px 0 0 15px;
+}
+
+.instagram {
+    background: linear-gradient(to bottom, #e73cd3, #f39c12);
+
+
+}
+
+.twich {
+    background-color: #8341f7;
+
+}
+
+.tik-tok {
+    background-color: #000000;
+
+}
+
+.twitter {
+    background-color: #04a1f7;
+
+}
+
+.linkedon {
+    background-color: #055a87;
+
+}
+
+.mail {
+    background-color: #234a55;
+
+}
+
+.whotsapp {
+    background-color: #40c259;
+    border-bottom-right-radius: 25px;
+
+}
+
+.shadow {
+    background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.881));
+    width: 500px;
+    height: 60%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.lin-tex {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    background-color: white;
+    padding: 8px 15px;
+    right: -15px;
+    bottom: 70px;
+    border-radius: 8px;
+
+
+    a {
+        font-family: Roboto;
+        font-weight: 600;
+        font-size: 16px;
+        letter-spacing: 1.08px;
+        color: rgb(7, 7, 7);
+        text-decoration: none;
+
+        span{
+            color: #565656;
+            font-weight: 400;
+        }
+
+    }
+    .iconn{
+        color: #000000;
+        font-size: 22px;
+        transform: rotate(-45deg);
+    }
+
+
+}
+
+/* link */
